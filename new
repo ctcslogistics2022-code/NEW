@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой Архив Склада</title>
+    <style>
+        body { font-family: sans-serif; background: #f4f4f9; display: flex; justify-content: center; padding: 50px; }
+        .container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 600px; }
+        h1 { color: #333; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .file-link { display: block; padding: 12px; margin: 8px 0; background: #eef2ff; color: #4f46e5; text-decoration: none; border-radius: 6px; transition: 0.2s; }
+        .file-link:hover { background: #4f46e5; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📦 Склад архивов</h1>
+        <div id="file-list">Загрузка файлов...</div>
+    </div>
+
+    <script>
+        // ЗАМЕНИ ЭТО НА ID СВОЕЙ ПАПКИ
+        const FOLDER_ID = 'ВСТАВЬ_СЮДА_ID_ПАПКИ'; 
+        // Ссылка для прямого скачивания (шаблон)
+        const downloadUrl = (id) => `https://drive.google.com/uc?export=download&id=${id}`;
+
+        // В реальности для списка файлов нужен API Key, 
+        // но для начала можно просто добавить ссылки вручную или через Google Script.
+        // Давай для старта сделаем простую структуру.
+    </script>
+</body>
+</html>
